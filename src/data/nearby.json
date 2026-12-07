@@ -1,0 +1,866 @@
+[
+  {
+    "slug": "catedral",
+    "town": "Granada",
+    "kind": "church",
+    "coordinates": "11.929864,-85.953139",
+    "photoSource": "https://tramites.intur.gob.ni/Catedral_de_Granada_-_001-4477363969898396868.jpg",
+    "text": {
+      "es": {
+        "name": "Catedral de Granada",
+        "description": "La fachada amarilla y las columnas claras cierran el lado oriental del Parque Central. Cruza la plaza para ver de cerca el pórtico y, si el templo está abierto entre oficios, recorre la nave sin interrumpir a los fieles.",
+        "photo": "Desde los senderos del parque cabe la fachada completa."
+      },
+      "en": {
+        "name": "Granada Cathedral",
+        "description": "The yellow front and pale columns close the eastern side of Central Park. Cross the square for a close look at the portico and, between services when the doors are open, walk the nave quietly.",
+        "photo": "The park paths give you room for the whole façade."
+      },
+      "zh": {
+        "name": "格拉纳达主教座堂",
+        "description": "黄色立面与浅色柱廊构成中央公园的东侧背景。穿过广场可近看门廊，礼拜间隙开放时再安静参观中殿。",
+        "photo": "从公园步道取景，可以拍下完整正面。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-la-merced",
+    "town": "Granada",
+    "kind": "church",
+    "coordinates": "11.929491,-85.95676",
+    "photoSource": "https://tramites.intur.gob.ni/Iglesia_La_Merced_01-8131703765526961849.jpg",
+    "text": {
+      "es": {
+        "name": "Iglesia La Merced",
+        "description": "La Merced se distingue por su fachada oscura y su campanario. Desde el Parque Central camina hacia el oeste y pregunta en la entrada por el acceso a la torre, que ofrece una vista sobre los tejados de Granada.",
+        "photo": "Desde la torre, encuadra los tejados hacia la catedral."
+      },
+      "en": {
+        "name": "La Merced Church",
+        "description": "La Merced is recognizable by its dark façade and bell tower. Walk west from Central Park and ask at the door about climbing the tower for a view over Granada’s rooftops.",
+        "photo": "From the tower, frame the rooftops toward the cathedral."
+      },
+      "zh": {
+        "name": "拉梅塞德教堂",
+        "description": "拉梅塞德教堂以深色立面和钟楼为标志。从中央公园向西步行，到门口询问钟楼开放情况，登高可望见格拉纳达的屋顶。",
+        "photo": "在钟楼朝主教座堂方向拍摄连片屋顶。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-xalteva",
+    "town": "Granada",
+    "kind": "church",
+    "coordinates": "11.928874,-85.960736",
+    "photoSource": "https://tramites.intur.gob.ni/Iglesia_Xalteva_01-1614706944453217583.jpg",
+    "text": {
+      "es": {
+        "name": "Iglesia Xalteva",
+        "description": "La iglesia marca el sector histórico de Xalteva. Sigue Calle Real desde La Merced y detente en el espacio abierto frente al templo antes de caminar hacia La Pólvora.",
+        "photo": "Desde el espacio abierto frente al templo se aprecia la torre sobre la portada."
+      },
+      "en": {
+        "name": "Xalteva Church",
+        "description": "The church marks the historic Xalteva district. Follow Calle Real from La Merced and pause in the open space opposite before continuing to La Pólvora.",
+        "photo": "Frame the tower and entrance from the open space opposite."
+      },
+      "zh": {
+        "name": "萨尔特瓦教堂",
+        "description": "教堂是萨尔特瓦历史街区的地标。从拉梅塞德教堂沿皇家街走来，先在教堂对面的开阔处停留，再往火药堡走。",
+        "photo": "从对面空地可将门面和上方的塔楼一同收入画面。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-guadalupe",
+    "town": "Granada",
+    "kind": "church",
+    "coordinates": "11.930544,-85.948392",
+    "photoSource": "https://tramites.intur.gob.ni/Iglesia_Guadalupe_01-2948897378609698709.jpg",
+    "text": {
+      "es": {
+        "name": "Iglesia Guadalupe",
+        "description": "La iglesia de Guadalupe marca el tramo oriental de La Calzada, entre el casco histórico y el lago. Haz una pausa frente al templo antes de continuar hacia la costa.",
+        "photo": "Retrocede por La Calzada para incluir la calle y el templo."
+      },
+      "en": {
+        "name": "Guadalupe Church",
+        "description": "Guadalupe Church marks the eastern stretch of La Calzada between the historic center and the lake. Pause at the church before continuing toward the waterfront.",
+        "photo": "Step back along La Calzada to include both the street and church."
+      },
+      "zh": {
+        "name": "瓜达卢佩教堂",
+        "description": "瓜达卢佩教堂位于拉卡尔萨达街东段，介于老城与湖滨之间。到湖边前可在教堂正面停留。",
+        "photo": "沿拉卡尔萨达街退几步，把街道和教堂一同拍入。"
+      }
+    }
+  },
+  {
+    "slug": "museos-san-francisco",
+    "town": "Granada",
+    "kind": "museum",
+    "coordinates": "11.932327,-85.952107",
+    "photoSource": "https://tramites.intur.gob.ni/Convento_San_Francisco_01-8047459589365091603.jpg",
+    "text": {
+      "es": {
+        "name": "Museos Convento San Francisco",
+        "description": "El antiguo convento reúne colecciones arqueológicas, incluidas esculturas de piedra procedentes de Zapatera. Dedica tiempo a las salas y al patio, y pregunta al entrar por el recorrido disponible.",
+        "photo": "Usa el patio para fotografiar las arcadas y consulta las reglas en las salas."
+      },
+      "en": {
+        "name": "San Francisco Convent Museums",
+        "description": "The former convent houses archaeological collections including stone sculptures from Zapatera. Allow time for the galleries and courtyard, and ask at the entrance which rooms are open.",
+        "photo": "Photograph the arches from the courtyard and check the gallery rules."
+      },
+      "zh": {
+        "name": "圣弗朗西斯科修道院博物馆",
+        "description": "昔日修道院陈列考古藏品，包括来自萨帕特拉岛的石雕。为展厅和庭院留出时间，进门时可询问当天开放的展厅。",
+        "photo": "可在庭院拍摄拱廊，展厅内先看拍照规定。"
+      }
+    }
+  },
+  {
+    "slug": "fortaleza-la-polvora",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.928606,-85.965256",
+    "photoSource": "https://tramites.intur.gob.ni/Foraleza_La_Polvora_01-509056247535020311.jpg",
+    "text": {
+      "es": {
+        "name": "Fortaleza La Pólvora",
+        "description": "Los muros de La Pólvora cierran el paseo hacia el oeste desde Xalteva. El recinto se construyó para guardar pólvora y permite leer su función defensiva desde la calle.",
+        "photo": "Desde una esquina pública puedes incluir dos frentes del muro."
+      },
+      "en": {
+        "name": "La Pólvora Fortress",
+        "description": "The walls of La Pólvora mark the western end of the walk from Xalteva. Built to store gunpowder, the site still shows its defensive purpose from the street.",
+        "photo": "A public street corner gives you two faces of the wall in one frame."
+      },
+      "zh": {
+        "name": "拉波尔沃拉堡垒",
+        "description": "从萨尔特瓦向西走，便来到拉波尔沃拉堡垒。这里曾储存火药，站在街上也能看出围墙的防御用途。",
+        "photo": "从公共街角可同时拍下两面城墙。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-municipal",
+    "town": "Granada",
+    "kind": "market",
+    "coordinates": "11.926647,-85.954756",
+    "photoSource": "https://tramites.intur.gob.ni/Mercado_Municipal_de_Granada_01-6297571134375067162.jpg",
+    "text": {
+      "es": {
+        "name": "Mercado Municipal",
+        "description": "En el mercado encontrarás puestos de frutas, alimentos y compras cotidianas. Desde el parque camina hacia el sur y entra por un paso despejado, dejando espacio a quienes cargan mercancía.",
+        "photo": "Pide permiso antes de fotografiar a comerciantes o sus puestos."
+      },
+      "en": {
+        "name": "Granada Municipal Market",
+        "description": "Fruit, food and everyday shopping fill the market stalls. Walk south from the park and use a clear entrance, leaving room for people carrying goods.",
+        "photo": "Ask before photographing vendors or their stalls."
+      },
+      "zh": {
+        "name": "格拉纳达市政市场",
+        "description": "市场里有水果、食品和日用品摊位。从公园向南步行，从通畅的通道进场，给搬运货物的人留出空间。",
+        "photo": "拍摄摊主或摊位前先征得同意。"
+      }
+    }
+  },
+  {
+    "slug": "antigua-estacion",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.937914,-85.955113",
+    "photoSource": "https://tramites.intur.gob.ni/01-7902697684329882578.JPG",
+    "text": {
+      "es": {
+        "name": "Antigua Estación del ferrocarril",
+        "description": "Al norte del Parque Central, la antigua estación recuerda el papel del ferrocarril en la ciudad. Recorre el exterior y compara el largo frente del edificio con las casas de la cuadra.",
+        "photo": "Busca una toma oblicua desde la acera opuesta."
+      },
+      "en": {
+        "name": "Old Railway Station",
+        "description": "North of Central Park, the old station recalls the role of the railroad in Granada. Walk along the exterior and compare its long frontage with the houses on the block.",
+        "photo": "Try an oblique view from the opposite sidewalk."
+      },
+      "zh": {
+        "name": "格拉纳达旧火车站",
+        "description": "旧车站位于中央公园以北，保留着格拉纳达铁路的历史印记。沿外墙步行，可以比较车站的长立面与街区住宅的尺度。",
+        "photo": "在对面人行道斜拍，呈现立面的长度。"
+      }
+    }
+  },
+  {
+    "slug": "capilla-maria-auxiliadora",
+    "town": "Granada",
+    "kind": "church",
+    "coordinates": "11.928294,-85.963736",
+    "photoSource": "https://tramites.intur.gob.ni/Capilla_Maria_Aux-7063285984853908271.jpg",
+    "text": {
+      "es": {
+        "name": "Capilla María Auxiliadora",
+        "description": "La capilla se visita en el extremo occidental del recorrido por Xalteva. Mira sus detalles desde la calle y deja tiempo para enlazar a pie con la fortaleza de La Pólvora.",
+        "photo": "Desde la acera, encuadra la portada y el remate superior."
+      },
+      "en": {
+        "name": "Mary Help of Christians Chapel",
+        "description": "The chapel sits at the western end of the Xalteva walk. Look at its details from the street and leave time to continue on foot to La Pólvora Fortress.",
+        "photo": "Frame the entrance and roofline from the sidewalk."
+      },
+      "zh": {
+        "name": "进教之佑圣母小堂",
+        "description": "小堂位于萨尔特瓦步行线西端。可从街上细看建筑，再预留步行时间前往拉波尔沃拉堡垒。",
+        "photo": "站在人行道上拍下门面和屋顶轮廓。"
+      }
+    }
+  },
+  {
+    "slug": "casa-de-los-leones",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.931144,-85.953602",
+    "photoSource": "https://tramites.intur.gob.ni/Casa_de_los_Leones_-_01-883928118506619989.jpg",
+    "text": {
+      "es": {
+        "name": "Casa de los Leones",
+        "description": "Busca la portada de piedra junto a la Plazuela de los Leones. El acceso conserva figuras de leones que dan nombre al edificio y se aprecian desde el espacio público.",
+        "photo": "Una toma frontal permite comparar las dos figuras de la portada."
+      },
+      "en": {
+        "name": "Casa de los Leones",
+        "description": "Look for the stone entrance by Plazuela de los Leones. The lion figures that give the house its name are visible from public space.",
+        "photo": "A straight-on shot lets you compare the paired figures."
+      },
+      "zh": {
+        "name": "狮子之家",
+        "description": "在小狮子广场旁寻找石砌门面。房屋因门口的狮子雕刻而得名，从公共空间即可看见。",
+        "photo": "正面取景便于对照门口两侧的雕刻。"
+      }
+    }
+  },
+  {
+    "slug": "casa-sor-maria-romero",
+    "town": "Granada",
+    "kind": "museum",
+    "coordinates": "11.927946,-85.958528",
+    "photoSource": "https://tramites.intur.gob.ni/Casa_Sor_Maria_R-5982076093624055200.jpg",
+    "text": {
+      "es": {
+        "name": "Casa Sor María Romero",
+        "description": "La casa granadina de Sor María Romero es una parada de memoria religiosa en el sector occidental del centro. Pregunta por la visita al llegar y da prioridad a un recorrido tranquilo.",
+        "photo": "Fotografía la fachada desde la calle y pregunta antes de fotografiar dentro."
+      },
+      "en": {
+        "name": "Sor María Romero House",
+        "description": "Sor María Romero’s Granada home is a religious heritage stop west of the center. Ask about visiting when you arrive and make this a quiet stop.",
+        "photo": "Photograph the front from the street and ask before taking photos indoors."
+      },
+      "zh": {
+        "name": "玛丽亚·罗梅罗修女故居",
+        "description": "玛丽亚·罗梅罗修女在格拉纳达的故居位于老城西侧。抵达后可询问参观方式，放慢脚步安静游览。",
+        "photo": "可在街上拍摄正面，室内拍照先询问。"
+      }
+    }
+  },
+  {
+    "slug": "chocomuseo",
+    "town": "Granada",
+    "kind": "museum",
+    "coordinates": "11.931923,-85.955278",
+    "photoSource": "https://tramites.intur.gob.ni/Museo_del_Chocolate_01-8093135740608028798.jpg",
+    "text": {
+      "es": {
+        "name": "ChocoMuseo",
+        "description": "La parada gira en torno al cacao y su transformación en chocolate. Si vas por un taller práctico, pregunta por el próximo turno antes de organizar el resto del paseo.",
+        "photo": "Pregunta si puedes fotografiar los utensilios y el cacao durante el taller."
+      },
+      "en": {
+        "name": "ChocoMuseo Granada",
+        "description": "This stop is devoted to cacao and its transformation into chocolate. If you want a hands-on workshop, ask for the next session before planning the rest of your walk.",
+        "photo": "Ask whether you may photograph the tools and cacao during the workshop."
+      },
+      "zh": {
+        "name": "格拉纳达巧克力博物馆",
+        "description": "这里围绕可可及其制成巧克力的过程展开。想参加动手体验，可先问下一场时间，再安排老城行程。",
+        "photo": "体验时可先询问能否拍摄工具和可可原料。"
+      }
+    }
+  },
+  {
+    "slug": "palacio-comunicaciones",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.930783,-85.953379",
+    "photoSource": "https://tramites.intur.gob.ni/Palacio_de_Comunicaciones_01-324048247243506587.jpg",
+    "text": {
+      "es": {
+        "name": "Palacio de Comunicaciones",
+        "description": "El Palacio de Comunicaciones forma parte del conjunto cívico próximo a la catedral. Planea una parada de arquitectura exterior y continúa a pie hacia la Plaza de la Independencia.",
+        "photo": "Usa la acera de enfrente para incluir el ancho del edificio."
+      },
+      "en": {
+        "name": "Communications Palace",
+        "description": "The Communications Palace is one of the civic buildings near the cathedral. Plan an exterior architecture stop and continue on foot to Independence Square.",
+        "photo": "Use the opposite sidewalk to fit the building’s full width."
+      },
+      "zh": {
+        "name": "格拉纳达通信宫",
+        "description": "通信宫是主教座堂附近的市政建筑之一。安排一站街景外观参观，随后步行到独立广场。",
+        "photo": "从对面人行道拍摄整栋建筑的宽度。"
+      }
+    }
+  },
+  {
+    "slug": "palacio-cultura",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.930212,-85.954527",
+    "photoSource": "https://tramites.intur.gob.ni/Palacio_de_la_Cultura_-_01-5951782259595421403.jpg",
+    "text": {
+      "es": {
+        "name": "Palacio de la Cultura Jorge Navas Cordonero",
+        "description": "Este edificio cultural queda junto al sector del Parque Central. Observa el frente desde la calle y consulta la cartelera local si quieres hacer coincidir la visita con una actividad.",
+        "photo": "Fotografía el edificio desde el borde del parque para dar contexto a la fachada."
+      },
+      "en": {
+        "name": "Jorge Navas Cordonero Palace of Culture",
+        "description": "This cultural building sits by Central Park. Look at its frontage from the street and check local listings if you want to visit during an event.",
+        "photo": "Frame the building from the edge of the park to give the façade context."
+      },
+      "zh": {
+        "name": "豪尔赫·纳瓦斯·科尔多内罗文化宫",
+        "description": "文化宫就在中央公园一带。先从街上看建筑正面，若想赶上活动，可查看当地活动公告。",
+        "photo": "从公园边缘取景，可同时交代建筑与广场的关系。"
+      }
+    }
+  },
+  {
+    "slug": "palacio-episcopal",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.930398,-85.953268",
+    "photoSource": "https://tramites.intur.gob.ni/Palacio_Episcopal_01-1243704448075407297.jpg",
+    "text": {
+      "es": {
+        "name": "Palacio Episcopal",
+        "description": "El Palacio Episcopal se aprecia desde el entorno de la catedral. La visita es una parada exterior para distinguir el edificio diocesano del templo y de los palacios civiles de la plaza.",
+        "photo": "Busca una toma de fachada desde la acera sin bloquear entradas."
+      },
+      "en": {
+        "name": "Episcopal Palace",
+        "description": "The Episcopal Palace is visible from the cathedral precinct. Make this an exterior stop to distinguish the diocesan building from the church and civic palaces around the square.",
+        "photo": "Photograph the front from the sidewalk and leave doorways clear."
+      },
+      "zh": {
+        "name": "格拉纳达主教宫",
+        "description": "主教宫在主教座堂附近。从外部观察，可辨认教区建筑、教堂以及广场周边市政建筑的不同用途。",
+        "photo": "站在人行道拍立面，把出入口留出来。"
+      }
+    }
+  },
+  {
+    "slug": "palacio-municipal",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.929362,-85.953944",
+    "photoSource": "https://tramites.intur.gob.ni/Palacio_Municipal_-_01-2908402187289445632.jpg",
+    "text": {
+      "es": {
+        "name": "Palacio Municipal",
+        "description": "El Palacio Municipal ocupa el borde sur del parque. Es una parada corta para ver cómo el gobierno municipal y la vida diaria comparten el entorno de la plaza.",
+        "photo": "Desde el parque, incluye el pórtico y la acera que lo separa de la plaza."
+      },
+      "en": {
+        "name": "Granada City Hall",
+        "description": "City Hall stands on the south side of the park. Make a brief stop to see how municipal government shares the square with daily city life.",
+        "photo": "From the park, frame the entrance and the sidewalk beside the square."
+      },
+      "zh": {
+        "name": "格拉纳达市政厅",
+        "description": "市政厅位于中央公园南侧。短暂停留，看看市政办公楼如何融入广场的日常生活。",
+        "photo": "从公园拍摄时把门廊和广场旁的人行道一同纳入。"
+      }
+    }
+  },
+  {
+    "slug": "plaza-independencia",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.930439,-85.953558",
+    "photoSource": "https://tramites.intur.gob.ni/Plaza_de_la_Independencia_-_01-7793511753988352251.jpg",
+    "text": {
+      "es": {
+        "name": "Plaza de la Independencia",
+        "description": "Al norte de la catedral, la Plaza de la Independencia ofrece un espacio cívico propio junto al Parque Central. Recorre el perímetro para ver cómo se enlazan los edificios y la calle.",
+        "photo": "Incluye el borde de la plaza y la silueta de la catedral en la misma toma."
+      },
+      "en": {
+        "name": "Independence Square",
+        "description": "North of the cathedral, Independence Square is a civic space beside Central Park. Walk around its edge to see how the buildings meet the street.",
+        "photo": "Include the square’s edge and the cathedral silhouette in the same frame."
+      },
+      "zh": {
+        "name": "独立广场",
+        "description": "独立广场位于主教座堂北侧，毗邻中央公园。沿着广场边缘走一圈，可以看到周围建筑如何与街道相接。",
+        "photo": "把广场边缘和主教座堂轮廓放进同一画面。"
+      }
+    }
+  },
+  {
+    "slug": "plazuela-leones",
+    "town": "Granada",
+    "kind": "city",
+    "coordinates": "11.931092,-85.95366",
+    "photoSource": "https://tramites.intur.gob.ni/Plaza_de_los_leones_-_01-6076818664266776792.jpg",
+    "text": {
+      "es": {
+        "name": "Plazuela de los Leones",
+        "description": "La Plazuela de los Leones es una pausa en el paseo entre el núcleo cívico y San Francisco. Quédate en la plazuela para leer el conjunto de fachadas, incluida la Casa de los Leones.",
+        "photo": "Encuadra la plazuela junto a las fachadas que delimitan el espacio."
+      },
+      "en": {
+        "name": "Lions Square",
+        "description": "Lions Square is a pause on the walk from the civic center to San Francisco. Stop in the square to take in the surrounding façades, including Casa de los Leones.",
+        "photo": "Frame the square with the façades around its edges."
+      },
+      "zh": {
+        "name": "小狮子广场",
+        "description": "从市政中心步行到圣弗朗西斯科修道院时，可以在小狮子广场停留，欣赏狮子之家等周围建筑的外观。",
+        "photo": "把小广场和围合空间的立面一起拍下来。"
+      }
+    }
+  },
+  {
+    "slug": "centro-turistico",
+    "town": "Granada",
+    "kind": "lake",
+    "coordinates": "11.9229,-85.940633",
+    "photoSource": "https://tramites.intur.gob.ni/Centro_Turistico_de_Granada_-_001-786867616048531453.jpg",
+    "text": {
+      "es": {
+        "name": "Centro turístico Granada",
+        "description": "El centro turístico reúne zonas de paseo y picnic a orillas del Cocibolca. Conviene separar la visita terrestre de cualquier salida en lancha y acordar el muelle exacto si combinas ambas.",
+        "photo": "Busca un encuadre desde la orilla con el lago al fondo."
+      },
+      "en": {
+        "name": "Granada Lakeside Recreation Center",
+        "description": "The recreation center has lakeshore paths and picnic areas on Cocibolca. Plan the shore visit separately from a boat trip and agree on the exact pier if you combine the two.",
+        "photo": "Compose from the shore with the lake behind your subject."
+      },
+      "zh": {
+        "name": "格拉纳达湖滨旅游中心",
+        "description": "旅游中心位于科西沃尔卡湖岸，有步行和野餐空间。若想连着乘船游湖，先分别安排岸上行程和船程，并约好具体码头。",
+        "photo": "在湖岸取景，把湖面作为背景。"
+      }
+    }
+  },
+  {
+    "slug": "isletas",
+    "town": "Granada",
+    "kind": "boat",
+    "coordinates": "11.911935,-85.928575",
+    "photoSource": "https://tramites.intur.gob.ni/Isletas01-241289356396384710.PNG",
+    "text": {
+      "es": {
+        "name": "Isletas de Granada",
+        "description": "Las isletas se recorren en lancha entre canales y pequeñas orillas arboladas. Acuerda por adelantado el embarcadero, la duración y las paradas con el operador.",
+        "photo": "Encuadra las orillas desde la embarcación sin ponerte de pie durante la marcha."
+      },
+      "en": {
+        "name": "Granada Islets",
+        "description": "Boats thread between channels and wooded shores in the islets. Agree on the departure pier, duration and stops with the boat operator in advance.",
+        "photo": "Frame the shores from the boat while remaining seated underway."
+      },
+      "zh": {
+        "name": "格拉纳达小岛群",
+        "description": "船只穿行于岛群水道与林木覆盖的小岛之间。出发前和船家确认码头、航程时间及停靠点。",
+        "photo": "航行时坐着拍摄岛岸。"
+      }
+    }
+  },
+  {
+    "slug": "fuerte-san-pablo",
+    "town": "Granada",
+    "kind": "boat",
+    "coordinates": "11.921139,-85.918857",
+    "photoSource": "https://tramites.intur.gob.ni/Fuerte_San_Pablo_-_01-4894496330324482829.jpg",
+    "text": {
+      "es": {
+        "name": "Fuerte San Pablo",
+        "description": "El fuerte ocupa una isla del archipiélago frente a Granada. Al contratar la lancha, menciona San Pablo por su nombre y pregunta si el itinerario incluye desembarco.",
+        "photo": "Desde la lancha se distingue cómo el fuerte se eleva sobre el agua."
+      },
+      "en": {
+        "name": "San Pablo Fort",
+        "description": "The fort occupies an island off Granada. When arranging the boat, name San Pablo specifically and ask whether the itinerary includes landing there.",
+        "photo": "From the boat you can show how the fort rises above the water."
+      },
+      "zh": {
+        "name": "圣巴勃罗堡",
+        "description": "堡垒位于格拉纳达外湖的一座小岛上。订船时请直接说圣巴勃罗堡，并询问行程是否包含登岛。",
+        "photo": "从船上拍摄，可呈现堡垒高出水面的轮廓。"
+      }
+    }
+  },
+  {
+    "slug": "isla-zapatera",
+    "town": "Granada",
+    "kind": "boat",
+    "coordinates": "11.737773,-85.837908",
+    "photoSource": "https://tramites.intur.gob.ni/Isla_Zapatera_02-4863346590111894257.jpg",
+    "text": {
+      "es": {
+        "name": "Isla Zapatera",
+        "description": "Zapatera combina paisaje insular y patrimonio arqueológico. Reserva el traslado con un guía u operador que acuerde el desembarco y los senderos que recorrerás.",
+        "photo": "Desde la orilla, fotografía el perfil de la isla y deja las piedras arqueológicas en su sitio."
+      },
+      "en": {
+        "name": "Zapatera Island",
+        "description": "Zapatera combines island scenery and archaeological heritage. Arrange transport with a guide or operator who specifies the landing and the trails you will walk.",
+        "photo": "Photograph the island profile from shore and leave archaeological stones in place."
+      },
+      "zh": {
+        "name": "萨帕特拉岛",
+        "description": "萨帕特拉岛兼有湖岛风景和考古遗存。提前和向导或船家约定登岛点与步行路线。",
+        "photo": "从岸边拍摄岛屿轮廓，考古石件请留在原处。"
+      }
+    }
+  },
+  {
+    "slug": "volcan-mombacho",
+    "town": "Granada",
+    "kind": "nature",
+    "coordinates": "11.834425,-85.978305",
+    "photoSource": "https://tramites.intur.gob.ni/Reserva_Natural_Volc%C3%A1n_Mombacho_-_01-2085473081602358597.jpg",
+    "text": {
+      "es": {
+        "name": "Volcán Mombacho",
+        "description": "El bosque nuboso de Mombacho rodea senderos y miradores en altura. Organiza el ascenso desde el acceso de la reserva y elige el sendero según el esfuerzo y el tiempo de tu grupo.",
+        "photo": "Usa los miradores habilitados y aprovecha los claros entre nubes."
+      },
+      "en": {
+        "name": "Mombacho Volcano Nature Reserve",
+        "description": "Mombacho’s cloud forest surrounds high trails and overlooks. Arrange the ascent from the reserve entrance and choose a trail to suit your group’s time and fitness.",
+        "photo": "Use designated overlooks and wait for breaks in the clouds."
+      },
+      "zh": {
+        "name": "蒙巴乔火山自然保护区",
+        "description": "蒙巴乔火山高处的步道与观景点被云雾林环绕。由保护区入口安排上山，按团队体力和时间选择步道。",
+        "photo": "在指定观景台取景，等云雾散开时拍摄。"
+      }
+    }
+  },
+  {
+    "slug": "laguna-apoyo",
+    "town": "Diriá",
+    "kind": "nature",
+    "coordinates": "11.901603,-86.043255",
+    "photoSource": "https://tramites.intur.gob.ni/Reserva_Laguna_de_Apoyo_-_01-7905257264075386640.jpg",
+    "text": {
+      "es": {
+        "name": "Reserva Natural Laguna de Apoyo",
+        "description": "La reserva protege una laguna de cráter entre Granada y Masaya. Decide si buscas una vista alta o acceso al agua antes de salir, pues son paradas distintas.",
+        "photo": "Desde un mirador, incluye el borde del cráter para mostrar la forma de la laguna."
+      },
+      "en": {
+        "name": "Apoyo Lagoon Nature Reserve",
+        "description": "The reserve protects a crater lake between Granada and Masaya. Decide whether you want a high overlook or access to the water before setting off, since they are different stops.",
+        "photo": "At an overlook, include the crater rim to show the lake’s shape."
+      },
+      "zh": {
+        "name": "阿波约潟湖自然保护区",
+        "description": "保护区涵盖格拉纳达与马萨亚之间的火山口湖。出发前先决定是去高处观景还是到湖岸，两种行程的入口不同。",
+        "photo": "在观景台把火山口边缘一同拍入，表现湖盆形状。"
+      }
+    }
+  },
+  {
+    "slug": "mirador-el-boquete",
+    "town": "Diriá",
+    "kind": "nature",
+    "coordinates": "11.8939,-86.047761",
+    "photoSource": "https://tramites.intur.gob.ni/Mirador_El_Boquete_01-3425432706808326182.jpg",
+    "text": {
+      "es": {
+        "name": "Mirador El Boquete",
+        "description": "El mirador de Diriá abre una vista elevada hacia la Laguna de Apoyo. Es una parada de panorámica que puedes enlazar con la parroquia del pueblo.",
+        "photo": "Enmarca la laguna y el borde vegetal desde la zona de observación."
+      },
+      "en": {
+        "name": "El Boquete Lookout",
+        "description": "Diriá’s lookout gives an elevated view across Apoyo Lagoon. Pair this panorama stop with the church in town.",
+        "photo": "Frame the lake and the fringe of vegetation from the viewing area."
+      },
+      "zh": {
+        "name": "埃尔博克特观景台",
+        "description": "迪里亚的观景台俯瞰阿波约潟湖。这一站可以和镇上的教堂连在同一条行程里。",
+        "photo": "从观景区把湖面与前景植被一并构图。"
+      }
+    }
+  },
+  {
+    "slug": "manantial-la-pila",
+    "town": "Diriá",
+    "kind": "nature",
+    "coordinates": "11.894593,-86.049291",
+    "photoSource": "https://tramites.intur.gob.ni/La_Pila_-_001-3158404227734211910.jpg",
+    "text": {
+      "es": {
+        "name": "Manantial La Pila",
+        "description": "La Pila es un manantial de Diriá, una parada distinta de los miradores de la laguna. Lleva calzado con agarre para aproximarte al entorno húmedo de la pila.",
+        "photo": "Fotografía el agua desde una superficie firme."
+      },
+      "en": {
+        "name": "La Pila Spring",
+        "description": "La Pila is a spring in Diriá, separate from the lagoon overlooks. Wear shoes with grip for the damp ground near the spring basin.",
+        "photo": "Photograph the water from firm ground."
+      },
+      "zh": {
+        "name": "拉皮拉泉",
+        "description": "拉皮拉是迪里亚的一处泉水，与潟湖观景台是不同地点。泉池边地面潮湿，穿防滑鞋更方便。",
+        "photo": "站在稳固地面拍摄泉水。"
+      }
+    }
+  },
+  {
+    "slug": "mirador-loma-del-pueblo",
+    "town": "Diriomo",
+    "kind": "nature",
+    "coordinates": "11.883612,-86.014952",
+    "photoSource": "https://tramites.intur.gob.ni/Mirador_Lomas_del_Pueblo_-_01-2377644878738662060.jpg",
+    "text": {
+      "es": {
+        "name": "Mirador Loma del Pueblo",
+        "description": "La loma de Diriomo permite leer el relieve de los alrededores desde arriba. Combina el alto con una parada en el centro de Diriomo y deja tiempo para el tramo de acceso.",
+        "photo": "Una toma amplia con el terreno en primer plano da profundidad a la vista."
+      },
+      "en": {
+        "name": "Loma del Pueblo Lookout",
+        "description": "This hilltop in Diriomo offers a view of the surrounding terrain. Pair it with a stop in central Diriomo and allow time for the approach.",
+        "photo": "A wide frame with land in the foreground gives the view depth."
+      },
+      "zh": {
+        "name": "洛马德尔普埃布洛观景台",
+        "description": "在迪里奥莫这座山丘上可以俯瞰周边地形。可搭配迪里奥莫镇中心游览，并给上山路段留出时间。",
+        "photo": "广角取景时保留前景地形，画面更有纵深。"
+      }
+    }
+  },
+  {
+    "slug": "casa-cajetas",
+    "town": "Diriomo",
+    "kind": "market",
+    "coordinates": "11.87458,-86.052526",
+    "photoSource": "https://tramites.intur.gob.ni/Casa_de_las_Cajetas_-_01-4266647980781840550.jpg",
+    "text": {
+      "es": {
+        "name": "Casa de las Cajetas",
+        "description": "En Diriomo, la Casa de las Cajetas pone el foco en los dulces y panes del pueblo. Pregunta qué se preparó ese día y elige una porción para compartir durante el paseo.",
+        "photo": "Pide permiso para hacer una foto de la bandeja de dulces."
+      },
+      "en": {
+        "name": "Casa de las Cajetas",
+        "description": "In Diriomo, Casa de las Cajetas showcases local sweets and breads. Ask what was made that day and pick a portion to share during the walk.",
+        "photo": "Ask permission to photograph the sweets tray."
+      },
+      "zh": {
+        "name": "卡赫塔传统甜点屋",
+        "description": "迪里奥莫的甜点屋主打当地糖果和糕点。可以问问当天制作了哪些口味，选一份在逛镇时分着吃。",
+        "photo": "想拍甜点托盘时先征求同意。"
+      }
+    }
+  },
+  {
+    "slug": "santuario-candelaria",
+    "town": "Diriomo",
+    "kind": "church",
+    "coordinates": "11.874215,-86.051199",
+    "photoSource": "https://tramites.intur.gob.ni/Santuario_de_NS_Candelaria-1842778735943856122.jpg",
+    "text": {
+      "es": {
+        "name": "Santuario de Nuestra Señora de Candelaria",
+        "description": "El santuario diocesano es una parada de arte sacro en Diriomo. Combínalo con la Casa de las Cajetas y deja el interior para un momento sin oficio.",
+        "photo": "Busca un encuadre frontal desde el espacio público del pueblo."
+      },
+      "en": {
+        "name": "Our Lady of Candelaria Shrine",
+        "description": "The diocesan shrine is a sacred-art stop in Diriomo. Pair it with Casa de las Cajetas and visit the interior between services.",
+        "photo": "Find a straight-on view from the town’s public space."
+      },
+      "zh": {
+        "name": "烛光圣母圣所",
+        "description": "这座教区圣所在迪里奥莫，可以与甜点屋一起游览。想进内部看宗教艺术，选礼拜间隙前往。",
+        "photo": "从镇上的公共空间正面取景。"
+      }
+    }
+  },
+  {
+    "slug": "parroquia-san-pedro",
+    "town": "Diriá",
+    "kind": "church",
+    "coordinates": "11.8868,-86.056039",
+    "photoSource": "https://tramites.intur.gob.ni/Parroquia_San_Pedro_-_01-8301135550092636092.jpg",
+    "text": {
+      "es": {
+        "name": "Parroquía San Pedro",
+        "description": "La parroquia San Pedro es una referencia del núcleo de Diriá. Visítala como parte del paseo por el pueblo antes de seguir hacia El Boquete o La Pila.",
+        "photo": "Toma la fachada desde un punto público y deja libre el paso a los fieles."
+      },
+      "en": {
+        "name": "Saint Peter Parish Church",
+        "description": "Saint Peter Parish Church is a landmark in central Diriá. Visit it on the town walk before heading to El Boquete or La Pila.",
+        "photo": "Photograph the front from public space and keep access clear for worshippers."
+      },
+      "zh": {
+        "name": "圣彼得堂",
+        "description": "圣彼得堂是迪里亚镇中心的地标。先逛镇中心看教堂，再前往埃尔博克特观景台或拉皮拉泉。",
+        "photo": "从公共空间拍正面，同时为礼拜者留出通道。"
+      }
+    }
+  },
+  {
+    "slug": "parroquia-santa-ana",
+    "town": "Nandaime",
+    "kind": "church",
+    "coordinates": "11.756229,-86.052882",
+    "photoSource": "https://tramites.intur.gob.ni/Parroquia_de_Santa_Ana_01-6939813127357562505.jpg",
+    "text": {
+      "es": {
+        "name": "Parroquia Santa Ana",
+        "description": "La parroquia de Santa Ana es una parada de arquitectura y arte sacro en Nandaime. Combina el templo con la casa museo del municipio en un recorrido por el centro.",
+        "photo": "Encuadra la portada desde el espacio abierto frente a la parroquia."
+      },
+      "en": {
+        "name": "Saint Anne Parish Church",
+        "description": "Saint Anne Parish Church is a stop for architecture and sacred art in Nandaime. Pair it with the town museum on a walk through the center.",
+        "photo": "Frame the entrance from the open space facing the church."
+      },
+      "zh": {
+        "name": "圣安娜堂",
+        "description": "圣安娜堂位于南代梅，适合看当地教堂建筑和宗教艺术。可与镇上的纪念馆串成一条步行路线。",
+        "photo": "从教堂对面的开阔处拍摄门面。"
+      }
+    }
+  },
+  {
+    "slug": "casa-museo-nandaime",
+    "town": "Nandaime",
+    "kind": "museum",
+    "coordinates": "11.756725,-86.057356",
+    "photoSource": "https://tramites.intur.gob.ni/Casa_de_los_Heroes_y_Martirez_-_01-6421048826612551957.jpg",
+    "text": {
+      "es": {
+        "name": "Casa museo de los héroes y mártires",
+        "description": "La casa museo de Nandaime aborda la memoria histórica local. Pregunta por la atención al público y reserva tiempo para recorrer las salas cuando estén abiertas.",
+        "photo": "Empieza con la fachada y consulta las normas de fotografía interior."
+      },
+      "en": {
+        "name": "Heroes and Martyrs House Museum",
+        "description": "Nandaime’s house museum focuses on local historical memory. Ask about visitor access and allow time to read the displays when rooms are open.",
+        "photo": "Start with the façade and ask about indoor photography rules."
+      },
+      "zh": {
+        "name": "南代梅英雄与烈士纪念馆",
+        "description": "南代梅的纪念馆呈现当地历史记忆。可先问开放安排，展厅开放时留时间细读展陈。",
+        "photo": "先拍外立面，进馆后再询问室内摄影规定。"
+      }
+    }
+  },
+  {
+    "slug": "aguas-agrias-la-nanda",
+    "town": "Nandaime",
+    "kind": "nature",
+    "coordinates": "11.768022,-85.984865",
+    "photoSource": "https://tramites.intur.gob.ni/Aguas_Agrias_01-6371864370616051849.jpg",
+    "text": {
+      "es": {
+        "name": "Iniciativa de Turismo Rural Comunitario Aguas Agrias – La Nanda",
+        "description": "Esta iniciativa de turismo comunitario de Nandaime reúne recorridos guiados y una visita al entorno del río. Coordina el punto de encuentro con el grupo local antes de salir.",
+        "photo": "Fotografía el entorno del río desde los puntos que indique el guía."
+      },
+      "en": {
+        "name": "Aguas Agrias–La Nanda Community Tourism",
+        "description": "This community tourism initiative in Nandaime combines guided walks with a visit to the river area. Arrange the meeting point with the local group before setting off.",
+        "photo": "Photograph the river setting from the spots your guide points out."
+      },
+      "zh": {
+        "name": "阿瓜斯阿格里亚斯－拉南达社区游览区",
+        "description": "南代梅的社区旅游项目包含向导步行和河边游览。出发前和当地团队约好集合点。",
+        "photo": "在向导指引的地点拍摄河流环境。"
+      }
+    }
+  },
+  {
+    "slug": "lagunas-mecatepe",
+    "town": "Nandaime",
+    "kind": "nature",
+    "coordinates": "11.780266,-85.968994",
+    "photoSource": "https://tramites.intur.gob.ni/Plazuelas01-3869381582740111337.PNG",
+    "text": {
+      "es": {
+        "name": "Reserva Natural Lagunas de Mecatepe – Finca Las Plazuelas",
+        "description": "El acceso de Finca Las Plazuelas sirve para explorar el paisaje de las lagunas de Mecatepe. Acuerda el recorrido por la finca y lleva agua para los tramos abiertos.",
+        "photo": "Desde tierra firme, incluye la vegetación que enmarca las lagunas."
+      },
+      "en": {
+        "name": "Mecatepe Lagoons Nature Reserve",
+        "description": "The Finca Las Plazuelas access serves the Mecatepe lagoon landscape. Arrange your route through the property and carry water for exposed stretches.",
+        "photo": "From firm ground, include the vegetation that frames the lagoons."
+      },
+      "zh": {
+        "name": "梅卡特佩潟湖自然保护区",
+        "description": "拉斯普拉苏埃拉斯农场入口通往梅卡特佩潟湖一带。提前约好农场内的路线，经过开阔路段时带足饮水。",
+        "photo": "在稳固岸边拍摄，将环绕潟湖的植被纳入画面。"
+      }
+    }
+  },
+  {
+    "slug": "balneario-el-guayabo",
+    "town": "Granada",
+    "kind": "lake",
+    "coordinates": "12.03402,-85.923553",
+    "photoSource": "https://tramites.intur.gob.ni/El_Guayabo_-_01-1453079291814016399.jpg",
+    "text": {
+      "es": {
+        "name": "Balneario el Guayabo",
+        "description": "El Guayabo es una parada de costa al norte de Granada. Planea el regreso con antelación y deja tiempo para caminar junto al lago.",
+        "photo": "Fotografía la línea de costa desde un tramo firme de la orilla."
+      },
+      "en": {
+        "name": "El Guayabo Lakeshore",
+        "description": "El Guayabo is a lakeshore stop north of Granada. Plan your return ahead of time and leave time for a stroll beside the lake.",
+        "photo": "Use firm ground on the shore to photograph the coastline."
+      },
+      "zh": {
+        "name": "埃尔瓜亚沃湖滨游憩地",
+        "description": "埃尔瓜亚沃是格拉纳达以北的一处湖滨游憩地。提前安排回程，留时间沿湖散步。",
+        "photo": "在稳固岸段拍摄延伸的湖岸线。"
+      }
+    }
+  },
+  {
+    "slug": "balneario-casa-tejas",
+    "town": "Granada",
+    "kind": "lake",
+    "coordinates": "11.786160,-85.896382",
+    "photoSource": "https://tramites.intur.gob.ni/01-4743933948980005589.JPG",
+    "text": {
+      "es": {
+        "name": "Balneario Casa de Tejas",
+        "description": "Casa de Tejas es una parada de costa en el municipio de Granada. Reserva un trayecto propio para llegar a este punto y pasea por la orilla antes de emprender el regreso.",
+        "photo": "Encuadra el agua desde la orilla con espacio para el horizonte."
+      },
+      "en": {
+        "name": "Casa de Tejas Lakeshore",
+        "description": "Casa de Tejas is a lakeshore stop in Granada municipality. Arrange a ride specifically to this location and walk along the shore before heading back.",
+        "photo": "Frame the lake from shore with room for the horizon."
+      },
+      "zh": {
+        "name": "卡萨德特哈斯湖滨游憩地",
+        "description": "卡萨德特哈斯位于格拉纳达市镇的湖岸。安排车辆到这个具体地点，回程前可沿岸步行。",
+        "photo": "从岸边拍湖面，给地平线留出空间。"
+      }
+    }
+  }
+]
