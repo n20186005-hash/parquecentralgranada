@@ -14,6 +14,8 @@ import FAQSection from '@/components/FAQSection';
 import SourcesSection from '@/components/SourcesSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
+import NearbyPlaces from '@/components/NearbyPlaces';
+import type { Locale } from '@/i18n/routing';
 
 const baseUrl = 'https://www.parquecentralgranada.com';
 const mapsUrl = 'https://maps.app.goo.gl/GTNNgPRpdFnXWfBn6';
@@ -132,6 +134,7 @@ export default async function HomePage({
         <HoursSection />
         <TicketsSection />
         <TransportSection />
+        <NearbyPlaces locale={locale as Locale} />
         <Gallery />
         <Reviews />
         <FAQSection />
