@@ -1,5 +1,5 @@
 import type { Locale } from '@/i18n/routing';
-import { groupOf, labels, nearby, nearbyPath, photoPath, type Attraction } from '@/data/nearby';
+import { labels, nearby, nearbyPath, photoPath, type Attraction } from '@/data/nearby';
 
 export function NearbyCards({places, locale}: {places: Attraction[]; locale: Locale}) {
   return (
@@ -26,7 +26,7 @@ export default function NearbyPlaces({locale}: {locale: Locale}) {
       <div className="mx-auto max-w-4xl">
         <h2 className="mb-4 text-3xl font-semibold"><a className="hover:underline" href={nearbyPath(locale)}>{t.title}</a></h2>
         <p className="mb-6 text-[var(--text-secondary)]">{t.summary}</p>
-        <NearbyCards locale={locale} places={nearby.filter((place) => groupOf(place) === 'city').slice(0, 3)} />
+        <NearbyCards locale={locale} places={nearby.filter((place) => ['catedral', 'iglesia-guadalupe', 'calle-la-calzada'].includes(place.slug))} />
         <a className="mt-6 inline-block font-semibold text-[var(--accent)] underline" href={nearbyPath(locale)}>{t.more}</a>
       </div>
     </section>

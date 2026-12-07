@@ -12,7 +12,7 @@ export const photoPath = (slug: string) => `/nearby/${slug}.webp`;
 export const mapSearch = (place: Attraction) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.text.es.name}, ${place.town}, Nicaragua`)}`;
 export const directions = (place: Attraction) =>
-  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(place.coordinates)}`;
+  place.coordinates ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(place.coordinates)}` : mapSearch(place);
 
 export function alternatesFor(slug?: string) {
   return {
@@ -24,7 +24,7 @@ export function alternatesFor(slug?: string) {
 }
 
 export function groupOf(place: Attraction): 'city' | 'lake' | 'regional' {
-  if (place.kind === 'lake' || place.kind === 'boat') return 'lake';
+  if (['lake', 'boat', 'pier'].includes(place.kind)) return 'lake';
   return place.town === 'Granada' && place.slug !== 'volcan-mombacho' ? 'city' : 'regional';
 }
 
@@ -139,7 +139,8 @@ export function ratingFor(slug: string, locale: Locale) {
 }
 
 export function details(place: Attraction, locale: Locale) {
-  const [hours, tickets] = guidance[place.kind as keyof typeof guidance][locale];
+  const kind = place.kind === 'street' ? 'city' : place.kind === 'pier' ? 'boat' : place.kind;
+  const [hours, tickets] = guidance[kind as keyof typeof guidance][locale];
   const t = labels[locale];
   const transport = t.walks[place.kind === 'boat' ? 2 : groupOf(place) === 'city' ? 0 : 1];
   const managers: Record<string, string> = {
@@ -156,5 +157,5 @@ export function details(place: Attraction, locale: Locale) {
     en: 'Nicaraguan Tourism Institute (INTUR)',
     zh: '尼加拉瓜旅游局（INTUR）',
   }[locale] : managers[place.slug];
-  return {hours, tickets, transport, manager, managerSource: managerSources[place.slug] || source};
+  return {hours, tickets, transport, manager, managerSource: managerSources[place.slug] || place.visitSource || source};
 }

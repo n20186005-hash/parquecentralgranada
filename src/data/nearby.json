@@ -862,5 +862,63 @@
         "photo": "从岸边拍湖面，给地平线留出空间。"
       }
     }
+  },
+  {
+    "slug": "calle-la-calzada",
+    "town": "Granada",
+    "kind": "street",
+    "coordinates": null,
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Calle_La_Calzada.jpg",
+    "photoCredit": {
+      "author": "Nolabob",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "visitSource": "https://granadaciudadcreativa.com/calle-la-calzada/",
+    "text": {
+      "es": {
+        "name": "Calle La Calzada",
+        "description": "La Calzada conecta el entorno de la catedral con la orilla del Cocibolca. Camina hacia el este desde el Parque Central, detente frente a la iglesia de Guadalupe para ver el desnivel de la calle y sigue hacia el lago. Las terrazas se concentran cerca del centro.",
+        "photo": "Desde la acera, encuadra las fachadas y la perspectiva de la calle."
+      },
+      "en": {
+        "name": "La Calzada Street",
+        "description": "La Calzada connects the cathedral quarter with the shore of Lake Cocibolca. Walk east from Central Park, stop at Guadalupe Church to see the street’s change in level, then continue toward the lake. Restaurant terraces cluster near the town centre.",
+        "photo": "Frame the façades and the view down the street from the sidewalk."
+      },
+      "zh": {
+        "name": "拉卡尔萨达街",
+        "description": "拉卡尔萨达街连接主教座堂街区与科西沃尔卡湖岸。从中央公园向东走，在瓜达卢佩教堂前看看街道的高低变化，再继续走向湖岸。靠近老城中心的一段有较多露天餐座。",
+        "photo": "站在人行道上，把两侧立面和街道纵深一起拍进去。"
+      }
+    }
+  },
+  {
+    "slug": "puerto-asese",
+    "town": "Granada",
+    "kind": "pier",
+    "coordinates": "11.89865,-85.92988",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Puerto_Asese%2C_marina_area_in_Granada_Nicaragua.jpg",
+    "photoCredit": {
+      "author": "Mark Stevens",
+      "license": "https://creativecommons.org/licenses/by-sa/1.0/"
+    },
+    "visitSource": "https://visitanicaragua.com/en/islands/islets-of-Granada/",
+    "text": {
+      "es": {
+        "name": "Puerto Asese",
+        "description": "Puerto Asese es uno de los puntos de salida para paseos por las Isletas de Granada. Úsalo como destino desde tierra cuando tu operador indique Asese y pide el punto de encuentro dentro del puerto, la hora de regreso y las paradas incluidas.",
+        "photo": "Fotografía las lanchas desde tierra sin ocupar la rampa de embarque."
+      },
+      "en": {
+        "name": "Puerto Asese",
+        "description": "Puerto Asese is one of the departure points for Granada Islets boat trips. Use it as your land destination when your operator specifies Asese, and ask for the meeting point within the port, the return time and included stops.",
+        "photo": "Photograph the boats from shore while keeping the boarding ramp clear."
+      },
+      "zh": {
+        "name": "阿塞塞港",
+        "description": "阿塞塞港是格拉纳达小岛群游船的登船点之一。船家约在阿塞塞港时，用港口作为陆路导航目的地，再确认港内集合点、返航时间和包含的停靠点。",
+        "photo": "在岸上拍摄船只，给登船坡道留出通道。"
+      }
+    }
   }
 ]

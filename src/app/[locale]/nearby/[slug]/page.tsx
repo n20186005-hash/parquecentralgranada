@@ -5,6 +5,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { NearbyCards, NearbyHero } from '@/components/NearbyPlaces';
 import { alternatesFor, details, directions, groupOf, labels, mapSearch, nearby, nearbyPath, photoPath, ratingFor, site, source } from '@/data/nearby';
+import { boarding, boardingMaps, boardingSource, creditNote, lakeshoreLinks } from '@/data/lakeshore';
 import type { Locale } from '@/i18n/routing';
 
 type Props = {params: Promise<{locale: Locale; slug: string}>};
@@ -56,10 +57,13 @@ export default async function AttractionPage({params}: Props) {
   const img = photoPath(slug);
   const map = mapSearch(place);
   const url = site + nearbyPath(locale, slug);
-  const [latitude, longitude] = place.coordinates.split(',').map(Number);
+  const coords = place.coordinates?.split(',').map(Number);
+  const boardingText = boarding[locale];
+  const showBoarding = ['centro-turistico', 'puerto-asese', 'isletas', 'fuerte-san-pablo'].includes(slug);
   const address = `${place.text.es.name}, ${place.town}, ${t.country}`;
   const related = nearby.filter((item) => item.slug !== slug && groupOf(item) === groupOf(place));
-  const suggestions = [
+  const linked = lakeshoreLinks(slug).flatMap((target) => nearby.filter((item) => item.slug === target));
+  const suggestions = linked.length ? linked : [
     ...related.filter((item) => item.town === place.town),
     ...related.filter((item) => item.town !== place.town),
   ].slice(0, 3);
@@ -72,7 +76,7 @@ export default async function AttractionPage({params}: Props) {
         url, name, description, alternateName: place.text.es.name,
         image: site + img, hasMap: map,
         address: {'@type': 'PostalAddress', addressLocality: place.town, addressRegion: 'Granada', addressCountry: 'NI'},
-        geo: {'@type': 'GeoCoordinates', latitude, longitude},
+        ...(coords && {geo: {'@type': 'GeoCoordinates', latitude: coords[0], longitude: coords[1]}}),
       },
       {
         '@type': 'BreadcrumbList', itemListElement: [
@@ -94,7 +98,7 @@ export default async function AttractionPage({params}: Props) {
         <NearbyHero title={name} img={img}>
           <p className="mb-5 text-lg">{place.town}, {t.country}</p>
           {rating && <p className="mb-3"><a href={rating.source} className="underline">★ {rating.value}</a></p>}
-          <a href={navigation} className="inline-block rounded-full bg-white/20 px-4 py-2 font-semibold hover:bg-white/30">{place.kind === 'boat' ? t.map : t.directions}</a>
+          <a href={navigation} className="inline-block rounded-full bg-white/20 px-4 py-2 font-semibold hover:bg-white/30">{(place.kind === 'boat' || !place.coordinates) ? t.map : t.directions}</a>
         </NearbyHero>
         <div className="mx-auto max-w-4xl space-y-10 px-4 py-10 sm:px-6 sm:py-14">
           <nav className="flex flex-wrap gap-2 text-sm">
@@ -115,14 +119,32 @@ export default async function AttractionPage({params}: Props) {
           </Section>
           <Section title={t.hours}><p>{hours}</p></Section>
           <Section title={t.tickets}><p>{tickets}</p></Section>
-          <Section title={t.transport}><p>{transport}</p></Section>
+          <Section title={t.transport}><p>{transport}</p>{slug === 'isla-zapatera' && <p>{boardingText.zapatera}</p>}</Section>
+          {showBoarding && <Section title={boardingText.title}>
+            <p>{boardingText.intro}</p>
+            <ul className="list-disc space-y-2 pl-5">
+              {boardingText.places.slice(0, 2).map((name, index) => (
+                <li key={name}><a className={linkStyle} href={boardingMaps[index]}>{name}</a></li>
+              ))}
+              <li><a className={linkStyle} href={slug === 'puerto-asese' ? directions(place) : nearbyPath(locale, 'puerto-asese')}>{boardingText.places[2]}</a></li>
+            </ul>
+            {slug === 'fuerte-san-pablo' && <p>{boardingText.fort}</p>}
+            <a className={linkStyle} href={boardingSource}>{t.source}</a>
+          </Section>}
+
           <Section title={t.route}>
             <ol className="list-decimal space-y-2 pl-6">
               <li>{transport}</li><li>{photo}</li>
               <li><a className={linkStyle} href={nearbyPath(locale, suggestions[0].slug)}>{suggestions[0].text[locale].name}</a></li>
             </ol>
           </Section>
-          <Section title={t.photos}><p>{photo}</p><a className={linkStyle} href={place.photoSource}>{t.photoCredit}</a></Section>
+          <Section title={t.photos}>
+            <p>{photo}</p>
+            {place.photoCredit ? (
+              <p>{creditNote[locale]} · <a href={place.photoSource} className={linkStyle}>{place.photoCredit.author}</a>
+                {' · '}<a href={place.photoCredit.license} className={linkStyle}>CC BY-SA</a></p>
+            ) : <a className={linkStyle} href={place.photoSource}>{t.photoCredit}</a>}
+          </Section>
           <Section title={t.stay}><p>{t.stayText}</p></Section>
           <Section title={t.reviews}>
             {rating && <p><strong>★ {rating.value}</strong> · <a className={linkStyle} href={rating.source}>{rating.detail}</a></p>}
@@ -138,7 +160,7 @@ export default async function AttractionPage({params}: Props) {
           <Section title={t.directions}>
             <p>{address}</p>
             <p><a className={linkStyle} href={map}>{t.map}</a></p>
-            <p><a className={linkStyle} href={source}>{t.source}</a></p>
+            <p><a className={linkStyle} href={place.visitSource || source}>{place.visitSource ? t.contact : t.source}</a></p>
           </Section>
           <Section title={t.more}>
             <NearbyCards places={suggestions} locale={locale} />
