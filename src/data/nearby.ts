@@ -9,8 +9,10 @@ export type Attraction = (typeof nearby)[number];
 export const nearbyPath = (locale: Locale, slug?: string) =>
   `/${locale}/nearby${slug ? `/${slug}` : ''}`;
 export const photoPath = (slug: string) => `/nearby/${slug}.webp`;
-export const mapSearch = (place: Attraction) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.text.es.name}, ${place.town}, Nicaragua`)}`;
+export const mapSearch = (place: Attraction) => {
+  const placeName = place.slug === 'puerto-asese' ? 'Puerto de Asese' : place.text.es.name;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${placeName}, ${place.town}, departamento de Granada, Nicaragua`)}`;
+};
 export const directions = (place: Attraction) =>
   place.coordinates ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(place.coordinates)}` : mapSearch(place);
 

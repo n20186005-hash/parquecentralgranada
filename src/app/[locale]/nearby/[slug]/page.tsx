@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 import { NearbyCards, NearbyHero } from '@/components/NearbyPlaces';
 import { alternatesFor, details, directions, groupOf, labels, mapSearch, nearby, nearbyPath, photoPath, ratingFor, site, source } from '@/data/nearby';
 import { boarding, boardingMaps, boardingSource, creditNote, lakeshoreLinks } from '@/data/lakeshore';
+import { observationFor } from '@/data/observations';
 import type { Locale } from '@/i18n/routing';
 
 type Props = {params: Promise<{locale: Locale; slug: string}>};
@@ -67,7 +68,20 @@ export default async function AttractionPage({params}: Props) {
     ...related.filter((item) => item.town === place.town),
     ...related.filter((item) => item.town !== place.town),
   ].slice(0, 3);
-  const faq = [address, transport, hours, tickets, photo];
+  const observation = observationFor(slug, locale);
+  const copy = {
+    es: {about: `Sobre ${name}`, watch: 'Qué observar en la visita', ask: '¿En qué detalles conviene fijarse?', rules: 'Planes de manejo ambiental', access: 'Consulta de acceso'},
+    en: {about: `About ${name}`, watch: 'What to look for', ask: 'What details should I look for?', rules: 'Environmental management plans', access: 'Visitor information'},
+    zh: {about: `关于${name}`, watch: '现场观察重点', ask: '到现场有哪些细节值得看？', rules: '环境管理计划', access: '参观咨询'},
+  }[locale];
+  const reservePlan = ['laguna-apoyo', 'lagunas-mecatepe'].includes(slug)
+    ? 'https://www.marena.gob.ni/planes-de-manejo/'
+    : undefined;
+  const faq = t.questions.map((question, index) => ({
+    question,
+    answer: [address, transport, hours, tickets, photo][index],
+  }));
+  if (observation) faq.push({question: copy.ask, answer: observation});
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -88,7 +102,7 @@ export default async function AttractionPage({params}: Props) {
     ],
   };
   const linkStyle = 'font-semibold text-[var(--accent)] underline underline-offset-4';
-  const navigation = place.kind === 'boat' ? map : directions(place);
+
 
   return (
     <>
@@ -98,16 +112,24 @@ export default async function AttractionPage({params}: Props) {
         <NearbyHero title={name} img={img}>
           <p className="mb-5 text-lg">{place.town}, {t.country}</p>
           {rating && <p className="mb-3"><a href={rating.source} className="underline">★ {rating.value}</a></p>}
-          <a href={navigation} className="inline-block rounded-full bg-white/20 px-4 py-2 font-semibold hover:bg-white/30">{(place.kind === 'boat' || !place.coordinates) ? t.map : t.directions}</a>
+          <a href={map} className="inline-block rounded-full bg-white/20 px-4 py-2 font-semibold hover:bg-white/30">{t.map}</a>
         </NearbyHero>
         <div className="mx-auto max-w-4xl space-y-10 px-4 py-10 sm:px-6 sm:py-14">
           <nav className="flex flex-wrap gap-2 text-sm">
             <a className={linkStyle} href={`/${locale}`}>{t.home}</a><span aria-hidden="true">›</span>
             <a className={linkStyle} href={nearbyPath(locale)}>{t.title}</a>
           </nav>
-          <Section title={t.about}><p>{description}</p>
-            <p><strong>{t.management}</strong> · <a className={linkStyle} href={managerSource}>{manager || t.contact}</a></p>
-          </Section>
+          <div className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-tertiary)] p-5 sm:p-7">
+            <Section title={copy.about}>
+              {manager ? (
+                <p><strong>{t.management}</strong> · <a className={linkStyle} href={managerSource}>{manager}</a></p>
+              ) : (
+                <p><strong>{reservePlan ? copy.rules : copy.access}</strong> · <a className={linkStyle} href={reservePlan || managerSource}>{reservePlan ? 'MARENA' : t.contact}</a></p>
+              )}
+              <p>{description}</p>
+            </Section>
+          </div>
+          {observation && <Section title={copy.watch}><p>{observation}</p></Section>}
           <Section title={t.info}>
             <dl className="divide-y divide-[var(--border-color)] rounded-xl bg-[var(--bg-tertiary)] p-5">
               {[[t.name, place.text.es.name], [t.location, `${place.town}, ${t.country}`]].map(([label, value]) => (
@@ -134,7 +156,7 @@ export default async function AttractionPage({params}: Props) {
 
           <Section title={t.route}>
             <ol className="list-decimal space-y-2 pl-6">
-              <li>{transport}</li><li>{photo}</li>
+              <li>{transport}</li><li>{observation || photo}</li>
               <li><a className={linkStyle} href={nearbyPath(locale, suggestions[0].slug)}>{suggestions[0].text[locale].name}</a></li>
             </ol>
           </Section>
@@ -151,15 +173,16 @@ export default async function AttractionPage({params}: Props) {
             <a className={linkStyle} href={map}>{t.reviewLink}</a>
           </Section>
           <Section title={t.faq}>
-            {t.questions.map((question, idx) => (
+            {faq.map(({question, answer}) => (
               <details key={question} className="rounded-lg border border-[var(--border-color)] bg-[var(--card-bg)] p-4">
-                <summary className="cursor-pointer font-semibold">{question}</summary><p className="pt-3">{faq[idx]}</p>
+                <summary className="cursor-pointer font-semibold">{question}</summary><p className="pt-3">{answer}</p>
               </details>
             ))}
           </Section>
           <Section title={t.directions}>
             <p>{address}</p>
             <p><a className={linkStyle} href={map}>{t.map}</a></p>
+            {coords && place.kind !== 'boat' && <p><a className={linkStyle} href={directions(place)}>{t.directions}</a></p>}
             <p><a className={linkStyle} href={place.visitSource || source}>{place.visitSource ? t.contact : t.source}</a></p>
           </Section>
           <Section title={t.more}>
