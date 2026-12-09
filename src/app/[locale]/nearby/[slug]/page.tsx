@@ -12,11 +12,8 @@ import type { Locale } from '@/i18n/routing';
 
 type Props = {params: Promise<{locale: Locale; slug: string}>};
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return nearby.map(({slug}) => ({slug}));
-}
+// Render details on request so a missing prerender cache entry cannot turn a valid slug into a 404.
+export const dynamic = 'force-dynamic';
 
 function findPlace(slug: string) {
   const place = nearby.find((item) => item.slug === slug);
