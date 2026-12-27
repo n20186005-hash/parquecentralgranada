@@ -101,6 +101,13 @@ export default async function LocaleLayout({
   return (
     <html lang={localeTags[locale] || 'zh-CN'} suppressHydrationWarning>
       <head>
+        <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+        <template
+          data-adsense-disabled=""
+          dangerouslySetInnerHTML={{
+            __html: '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script>',
+          }}
+        />
         <meta name="theme-color" content="#3a7a8d" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
